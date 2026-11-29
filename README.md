@@ -12,3 +12,6 @@ reverser.py
 
 reverse_words("hello first year") → "year first hello"
 reverse_words("") → ""
+
+สมาชิก 4: Nichaphat-Ri
+รหัสนักศึกษา:69114540107
